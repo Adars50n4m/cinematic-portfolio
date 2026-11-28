@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Ray — Vibe Coder &amp; Video Editor</title>
+  <meta name="description" content="Portfolio of Alex Ray — a vibe coder and video editor making cinematic websites, films and motion.">
+  <meta name="theme-color" content="#08080b">
+  <meta property="og:title" content="Alex Ray — Vibe Coder &amp; Video Editor">
+  <meta property="og:description" content="Cinematic websites, films and motion. Code with taste, cuts with rhythm.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff7a3d'/%3E%3Cstop offset='.55' stop-color='%23ff3d77'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%230a0705' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to work</a>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Alex Ray — home">
+        <span class="brand-mark">AR</span>
+        <span class="brand-name">Alex Ray</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#showreel">Showreel</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <span class="menu-status">Available for Q2 2026</span>
+      </nav>
+
+      <div class="nav-right">
+        <span class="status"><i></i>Open for work</span>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero-bg" id="heroBg" aria-hidden="true">
+        <span class="orb orb-a"></span>
+        <span class="orb orb-b"></span>
+        <span class="orb orb-c"></span>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-top">
+          <p class="eyebrow">Vibe coder <span>/</span> Video editor</p>
+          <p class="hero-rec"><i></i>REC <span id="heroTc">00:00:12:00</span></p>
+          <p class="hero-loc">Berlin — working worldwide</p>
+        </div>
+
+        <div class="hero-main">
+          <h1 class="hero-title">
+            <span class="h-line"><span class="h-word">Raw ideas.</span></span>
+            <span class="h-line"><span class="h-word"><em>Cinematic</em></span></span>
+            <span class="h-line"><span class="h-word">results.</span></span>
+          </h1>
+
+          <aside class="reel-card" data-tilt>
+            <div class="reel-screen">
+              <span class="reel-badge"><i></i>REEL / 2026</span>
+              <button class="reel-play" id="heroPlay" aria-label="Watch the showreel">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <div class="reel-foot"><span>Showreel</span><span>01:24</span></div>
+          </aside>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-copy">
+            <p class="hero-sub">I'm Alex — a vibe coder and video editor turning raw ideas into sites that move and films that hit. Code with taste, cuts with rhythm.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary magnetic" href="#showreel">Watch the reel
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="btn btn-ghost magnetic" href="#contact">Start a project</a>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat"><strong><span data-count="6">0</span>+</strong><span>Years crafting</span></div>
+            <div class="stat"><strong><span data-count="120">0</span>+</strong><span>Projects shipped</span></div>
+            <div class="stat"><strong><span data-count="40">0</span>M+</strong><span>Views generated</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Vibe coding</span><span class="marquee-star">✦</span>
+          <span class="marquee-item outline">Video editing</span><span class="marquee-star">✦</span>
+          <span class="marquee-item">Motion design</span><span class="marquee-star">✦</span>
+          <span class="marquee-item outline">Color grading</span><span class="marquee-star">✦</span>
+          <span class="marquee-item">Sound design</span><span class="marquee-star">✦</span>
+          <span class="marquee-item outline">Story</span><span class="marquee-star">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-item">Vibe coding</span><span class="marquee-star">✦</span>
+          <span class="marquee-item outline">Video editing</span><span class="marquee-star">✦</span>
+          <span class="marquee-item">Motion design</span><span class="marquee-star">✦</span>
+          <span class="marquee-item outline">Color grading</span><span class="marquee-star">✦</span>
+          <span class="marquee-item">Sound design</span><span class="marquee-star">✦</span>
+          <span class="marquee-item outline">Story</span><span class="marquee-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="showreel">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <p class="kicker"><span>01</span> Showreel</p>
+            <h2>Press play.<br><em>Feel something.</em></h2>
+          </div>
+          <p class="sec-note">Ninety seconds of websites, films and motion. Sound on, lights off.</p>
+        </div>
+
+        <div class="player reveal" id="player">
+          <div class="player-visual" aria-hidden="true">
+            <span class="pv-orb pv-a"></span>
+            <span class="pv-orb pv-b"></span>
+            <span class="pv-orb pv-c"></span>
+            <span class="pv-scan"></span>
+            <span class="pv-grain"></span>
+            <span class="pv-title">SHOWREEL<em>2026</em></span>
+          </div>
+
+          <div class="player-bar top">
+            <span><i class="rec-dot"></i>REC</span>
+            <span class="spacer"></span>
+            <span>4K &middot; 24FPS</span>
+          </div>
+
+          <button class="player-play" id="reelPlay" aria-label="Play showreel">
+            <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+
+          <div class="player-bar bottom">
+            <span id="reelTime">00:00</span>
+            <div class="timeline" id="timeline"><i id="reelProgress"></i></div>
+            <span>01:24</span>
+            <span class="sound-tag">SOUND ON</span>
+          </div>
+        </div>
+
+        <div class="player-meta reveal">
+          <div><span>Format</span><strong>4K &middot; 24fps</strong></div>
+          <div><span>Runtime</span><strong>01:24</strong></div>
+          <div><span>Year</span><strong>2026</strong></div>
+          <div><span>Cut by</span><strong>Alex Ray</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--work" id="work">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <p class="kicker"><span>02</span> Selected work</p>
+            <h2>Frames I'm<br><em>proud of.</em></h2>
+          </div>
+          <p class="sec-note">A few recent cuts — sites, films and motion for brands and humans.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-btn" data-filter="film" aria-pressed="false">Film</button>
+          <button class="filter-btn" data-filter="motion" aria-pressed="false">Motion</button>
+        </div>
+
+        <div class="work-grid is-all" id="workGrid">
+          <article class="work-card reveal" data-cat="film" data-project="neon-drift" tabindex="0" role="button" aria-label="View project: Neon Drift">
+            <div class="poster-frame">
+              <div class="poster p1">
+                <div class="poster-top"><span class="poster-index">01</span><span class="poster-role">Music video</span></div>
+                <div class="poster-bottom">
+                  <span class="poster-title">NEON<em>DRIFT</em></span>
+                  <div class="poster-meta">
+                    <span class="poster-duration">03:42</span>
+                    <span class="poster-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div><h3>Neon Drift</h3><p>Direction &middot; Edit &middot; Color</p></div>
+              <span class="work-year">2026</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="web" data-project="aether" tabindex="0" role="button" aria-label="View project: Aether">
+            <div class="poster-frame">
+              <div class="poster p2">
+                <div class="poster-top"><span class="poster-index">02</span><span class="poster-role">Web experience</span></div>
+                <div class="poster-bottom">
+                  <span class="poster-title">AETHER<em>audio</em></span>
+                  <div class="poster-meta">
+                    <span class="poster-duration">Live site</span>
+                    <span class="poster-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div><h3>Aether</h3><p>Vibe code &middot; WebGL &middot; Motion</p></div>
+              <span class="work-year">2025</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="film" data-project="midnight-run" tabindex="0" role="button" aria-label="View project: Midnight Run">
+            <div class="poster-frame">
+              <div class="poster p3">
+                <div class="poster-top"><span class="poster-index">03</span><span class="poster-role">Short film</span></div>
+                <div class="poster-bottom">
+                  <span class="poster-title">MIDNIGHT<em>run</em></span>
+                  <div class="poster-meta">
+                    <span class="poster-duration">07:12</span>
+                    <span class="poster-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div><h3>Midnight Run</h3><p>Edit &middot; Sound design</p></div>
+              <span class="work-year">2025</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="motion" data-project="solstice" tabindex="0" role="button" aria-label="View project: Solstice">
+            <div class="poster-frame">
+              <div class="poster p4">
+                <div class="poster-top"><span class="poster-index">04</span><span class="poster-role">Brand film</span></div>
+                <div class="poster-bottom">
+                  <span class="poster-title">SOLSTICE<em>atelier</em></span>
+                  <div class="poster-meta">
+                    <span class="poster-duration">01:00</span>
+                    <span class="poster-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div><h3>Solstice</h3><p>Direction &middot; Edit &middot; Color</p></div>
+              <span class="work-year">2025</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="web" data-project="pulse" tabindex="0" role="button" aria-label="View project: Pulse">
+            <div class="poster-frame">
+              <div class="poster p5">
+                <div class="poster-top"><span class="poster-index">05</span><span class="poster-role">Product launch</span></div>
+                <div class="poster-bottom">
+                  <span class="poster-title">PULSE<em>labs</em></span>
+                  <div class="poster-meta">
+                    <span class="poster-duration">00:45</span>
+                    <span class="poster-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div><h3>Pulse</h3><p>Edit &middot; Motion &middot; Launch site</p></div>
+              <span class="work-year">2024</span>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-cat="motion" data-project="echoes" tabindex="0" role="button" aria-label="View project: Echoes">
+            <div class="poster-frame">
+              <div class="poster p6">
+                <div class="poster-top"><span class="poster-index">06</span><span class="poster-role">Documentary</span></div>
+                <div class="poster-bottom">
+                  <span class="poster-title">ECHOES<em>of the city</em></span>
+                  <div class="poster-meta">
+                    <span class="poster-duration">12:08</span>
+                    <span class="poster-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div><h3>Echoes</h3><p>Edit &middot; Color &middot; Story</p></div>
+              <span class="work-year">2024</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <p class="kicker"><span>03</span> What I do</p>
+            <h2>Two crafts,<br><em>one obsession.</em></h2>
+          </div>
+          <p class="sec-note">From the first line of code to the final color pass — I care about the whole feeling.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service reveal">
+            <span class="service-num">01</span>
+            <span class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+            </span>
+            <h3>Vibe Coding</h3>
+            <p>Interactive sites and interfaces built with taste — smooth, fast and a little bit alive. Motion is part of the layout, not a layer on top.</p>
+            <ul class="service-tags"><li>React</li><li>Three.js</li><li>Framer Motion</li><li>GSAP</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service-num">02</span>
+            <span class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>
+            </span>
+            <h3>Video Editing</h3>
+            <p>Narrative-first edits for films, music videos and brand stories. Rhythm is everything — every cut earns its place or it goes.</p>
+            <ul class="service-tags"><li>Premiere Pro</li><li>DaVinci</li><li>Sound design</li><li>Story</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service-num">03</span>
+            <span class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
+            </span>
+            <h3>Motion &amp; Color</h3>
+            <p>Titles, transitions, VFX and grades that give every frame its mood. The invisible work that makes a piece feel expensive.</p>
+            <ul class="service-tags"><li>After Effects</li><li>Blender</li><li>Color grade</li><li>VFX</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--about" id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="portrait reveal">
+            <div class="portrait-top"><span><i class="rec-dot"></i>REC</span><span>BERLIN, DE</span></div>
+            <span class="portrait-monogram" aria-hidden="true">AR</span>
+            <div class="portrait-bottom">
+              <strong>Alex Ray</strong>
+              <span>Vibe coder / Editor</span>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="kicker"><span>04</span> About</p>
+            <h2>I build sites that move and cut films that <em>land.</em></h2>
+            <p>I'm Alex — a <strong>vibe coder and video editor</strong> obsessed with rhythm. I design and build sites that feel alive, then cut films that make people feel something.</p>
+            <p>Six years, two crafts, one goal: work that sticks. I've shipped launch films, festival shorts and interactive sites for small teams with big ideas — and I like being in the room where the story gets figured out.</p>
+            <ul class="tools">
+              <li>React</li><li>Framer Motion</li><li>Three.js</li><li>GSAP</li><li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve</li><li>Figma</li><li>Blender</li>
+            </ul>
+            <div class="about-stats">
+              <div><strong><span data-count="6">0</span>+</strong><span>Years</span></div>
+              <div><strong><span data-count="120">0</span>+</strong><span>Projects</span></div>
+              <div><strong><span data-count="40">0</span>M+</strong><span>Views</span></div>
+            </div>
+            <p class="signature">— let's make the good stuff.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="wrap reveal">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>Alex doesn't just edit — he <em>directs the feeling.</em> Our launch film hit 2.4M views in a week, and the site converted better than anything we'd shipped.</blockquote>
+        <cite>Maya Chen — Founder, Lumen Studio</cite>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap reveal">
+        <p class="kicker"><span>05</span> Contact</p>
+        <h2>Got a story<br>worth <em>telling?</em></h2>
+        <p class="contact-lead">Open for freelance projects, collaborations and strange ideas. Tell me what you're making.</p>
+        <div class="email-row">
+          <a class="email-link magnetic" href="mailto:hello@alexray.studio">hello@alexray.studio
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <button class="copy-btn" id="copyEmail" data-email="hello@alexray.studio" aria-label="Copy email address">Copy</button>
+        </div>
+        <div class="socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+          <a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo <span>↗</span></a>
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+          <a href="https://x.com" target="_blank" rel="noopener">X <span>↗</span></a>
+        </div>
+        <div class="contact-foot">
+          <span><i class="rec-dot"></i>Available for Q2 2026</span>
+          <span id="clock">Berlin</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark">AR</span>
+        <span class="brand-name">Alex Ray</span>
+      </a>
+      <p>&copy; 2026 Alex Ray — designed &amp; vibe-coded by me.</p>
+      <a class="to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" data-close aria-label="Close project">×</button>
+      <div class="modal-poster p1" id="modalPoster" aria-hidden="true"></div>
+      <div class="modal-body">
+        <p class="modal-kicker" id="modalKicker"></p>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <dl class="modal-meta">
+          <div><dt>Role</dt><dd id="mRole"></dd></div>
+          <div><dt>Client</dt><dd id="mClient"></dd></div>
+          <div><dt>Year</dt><dd id="mYear"></dd></div>
+        </dl>
+        <ul class="modal-tags" id="modalTags"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="framer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
